@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:8b0000,100:e10600&height=220&section=header&text=Vivek%20D%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20ML%20%7C%20RAG%20Systems%20%7C%20F1%20%26%20Finance%20Enthusiast&descAlignY=58&descSize=17&animation=fadeIn" width="100%" alt="Vivek D Chavan" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:e10600&height=220&section=header&text=Vivek%20D%20Chavan&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20and%20ML%20%7C%20RAG%20Systems%20%7C%20F1%20and%20Finance%20Enthusiast&descAlignY=58&descSize=17&animation=fadeIn" width="100%" alt="Vivek D Chavan" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2600&pause=900&color=E10600&center=true&vCenter=true&width=760&lines=B.Tech+CSE+(AI+%26+ML)+%2728%2C+Parul+University;Building+RAG+%26+LangGraph+systems;Python+%E2%80%A2+Node.js+%E2%80%A2+TensorFlow;Open+to+AI%2FML+internships" alt="Typing introduction" />
@@ -100,7 +100,7 @@ Hands-on projects including house-price prediction, spam detection, and Presence
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vckshood&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=e10600&line=e10600&point=ffffff" width="96%" alt="Vivek's contribution activity graph" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=E10600&center=true&vCenter=true&width=760&height=60&lines=Consistency+beats+intensity;Building+in+public%2C+one+commit+at+a+time;AI+%2B+ML+%7C+RAG+Systems+%7C+Open+Source" width="96%" alt="Vivek's contribution activity graph" />
 
 </div>
 
@@ -109,7 +109,7 @@ Hands-on projects including house-price prediction, spam detection, and Presence
 ## 🐍 Contribution snake
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/vckshood/vckshood/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake" width="96%" />
+  <img src="https://raw.githubusercontent.com/vckshood/vckshood/output/github-contribution-grid-snake-dark.svg?v=2" alt="Animated contribution snake" width="96%" />
 </div>
 
 ---
